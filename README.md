@@ -2,7 +2,7 @@
 
 Remote-friendly software companies that hire people in Europe. This list mirrors the directory at [europeanremote.com](https://europeanremote.com/teams), where every company has a page with its tech stack, benefits, work mode and the countries it hires from.
 
-The list has 228 companies. "Hiring now" marks the 99 companies that had remote roles open to people in Europe when the list was last checked, on 14 October 2026. Every company is checked once a month, and companies that shut down or were absorbed into another company are removed.
+The list has 226 companies. "Hiring now" marks the 102 companies that had remote roles open to people in Europe when the list was last checked, on 1 December 2026. Every company is checked once a month, and companies that shut down or were absorbed into another company are removed.
 
 [Subscribe to the job alerts](https://europeanremote.com/alerts) to get a weekly email with remote jobs open to people in Europe.
 
@@ -11,12 +11,11 @@ To add a company or correct an entry, read [CONTRIBUTING.md](CONTRIBUTING.md) or
 | Company | Headquarters | Domain | Work mode | Tech stack | Salary transparency | Global salary | Hiring now |
 | ------- | ------------ | ------ | --------- | ---------- | :-----------------: | :-----------: | :--------: |
 | [1Password](https://europeanremote.com/teams/1password) | Canada | Cybersecurity | Fully remote | Golang, React, TypeScript, AWS |  |  | Yes |
-| [2hire](https://europeanremote.com/teams/2hire) | Italy | Automotive & Mobility | Hybrid remote | Python, C, C++, React, TypeScript, AWS |  |  |  |
+| [2hire](https://europeanremote.com/teams/2hire) | Italy | Automotive & Mobility | Hybrid remote | Python, C, C++, React, TypeScript, AWS |  |  | Yes |
 | [360Learning](https://europeanremote.com/teams/360learning) | France | EdTech | Fully remote | AWS |  |  | Yes |
 | [37signals](https://europeanremote.com/teams/basecamp) | No office | Project management | Fully remote | Ruby, Rails |  | Yes |  |
 | [AbsenceSoft](https://europeanremote.com/teams/absencesoft) | United States | HR & Recruitment | Hybrid remote |  |  |  |  |
-| [Acante](https://europeanremote.com/teams/acante) | United States | Security | Hybrid remote | Java, Golang, React, Node.js, GraphQL, PostgreSQL, MongoDB, AWS |  |  |  |
-| [Adverity](https://europeanremote.com/teams/adverity) | Austria | Marketing | Hybrid remote | Python |  |  | Yes |
+| [Adverity](https://europeanremote.com/teams/adverity) | Austria | Marketing | Hybrid remote | Python |  |  |  |
 | [Agile Lab](https://europeanremote.com/teams/agile-lab) | Italy | Databases & tools | Fully remote | Node.js, Java, Scala, TypeScript, Python, React, Azure, AWS and 1 more | Yes | Yes | Yes |
 | [Ahrefs](https://europeanremote.com/teams/ahrefs) | Singapore | Marketing | Hybrid remote | Scala, OCaml, C++, React, Cloudflare |  | Yes |  |
 | [Airtable](https://europeanremote.com/teams/airtable) | United States | Databases & tools | Hybrid remote | Ruby, Node.js, JavaScript, TypeScript, AWS |  |  |  |
@@ -39,9 +38,9 @@ To add a company or correct an entry, read [CONTRIBUTING.md](CONTRIBUTING.md) or
 | [Bevy](https://europeanremote.com/teams/bevy) | United States | Collaboration | Hybrid remote | Python |  |  |  |
 | [BillionToOne](https://europeanremote.com/teams/billiontoone) | United States | Healthcare | Hybrid remote | Python, Django, React, TypeScript |  |  |  |
 | [Bind](https://europeanremote.com/teams/bind) | United Kingdom | Collaboration | Fully remote | JavaScript, Node.js, TypeScript, React |  | Yes |  |
-| [Bird](https://europeanremote.com/teams/messagebird) | Netherlands | Communication | Fully remote | Golang, JavaScript |  |  |  |
+| [Bird](https://europeanremote.com/teams/messagebird) | Netherlands | Communication | Fully remote | Golang, JavaScript |  |  | Yes |
 | [Bitwarden](https://europeanremote.com/teams/bitwarden) | United States | Cybersecurity | Hybrid remote | JavaScript, AWS |  |  | Yes |
-| [BlaBlaCar](https://europeanremote.com/teams/blablacar) | France | Logistics | Hybrid remote | Python |  |  |  |
+| [BlaBlaCar](https://europeanremote.com/teams/blablacar) | France | Logistics | Hybrid remote | Python |  |  | Yes |
 | [Blip](https://europeanremote.com/teams/blip) | Brazil | AI tools | Hybrid remote | Python |  |  |  |
 | [Block (formerly Square)](https://europeanremote.com/teams/block) | United States | FinTech | Fully remote | Python, Node.js, Java, Golang, Ruby, JavaScript, Azure |  |  | Yes |
 | [Buffer](https://europeanremote.com/teams/buffer) | No office | Social media | Fully remote | Node.js, Next.js, React, AWS | Yes |  | Yes |
@@ -53,30 +52,30 @@ To add a company or correct an entry, read [CONTRIBUTING.md](CONTRIBUTING.md) or
 | [Celonis](https://europeanremote.com/teams/celonis) | Germany | Developer Tools | Hybrid remote | AWS |  |  | Yes |
 | [Channel99](https://europeanremote.com/teams/channel99) | United States | Marketing | Hybrid remote | Java |  |  |  |
 | [ChartMogul](https://europeanremote.com/teams/chartmogul) | Germany | Enterprise Software | Fully remote | Ruby, JavaScript, Python, Rails, Vue.js, TypeScript, AWS |  |  |  |
-| [Chili Piper](https://europeanremote.com/teams/chili-piper) | United States | Sales | Fully remote | Kotlin, Scala, Akka, Play, GCP |  |  |  |
+| [Chili Piper](https://europeanremote.com/teams/chili-piper) | United States | Sales | Fully remote | Kotlin, Scala, Akka, Play, GCP |  |  | Yes |
 | [CircleCI](https://europeanremote.com/teams/circleci) | United States | DevOps | Hybrid remote | JavaScript |  |  | Yes |
 | [Clarity AI](https://europeanremote.com/teams/clarity-ai) | United States | Sustainability | Hybrid remote | Python, Java, AWS |  |  |  |
 | [Class Technologies](https://europeanremote.com/teams/class-technologies) | United States | EdTech | Fully remote | Node.js, JavaScript |  |  |  |
 | [Cloudbeds](https://europeanremote.com/teams/cloudbeds) | United States | Real Estate & Hospitality | Fully remote | PHP, Vue.js, React, AWS |  |  | Yes |
 | [Cloudera](https://europeanremote.com/teams/cloudera) | United States | Developer Tools | Hybrid remote | Java, TypeScript, Python, AWS |  |  | Yes |
 | [CoachHub](https://europeanremote.com/teams/coachhub) | Germany | HR & Recruitment | Fully remote | Python |  |  | Yes |
-| [Codacy](https://europeanremote.com/teams/codacy) | Portugal | Infrastructure | Fully remote | Scala, AWS | Yes |  | Yes |
+| [Codacy](https://europeanremote.com/teams/codacy) | Portugal | Infrastructure | Fully remote | Scala, AWS | Yes |  |  |
 | [Cognism](https://europeanremote.com/teams/cognism) | United Kingdom | Sales | Hybrid remote |  |  |  |  |
 | [Collabora](https://europeanremote.com/teams/collabora) | United Kingdom | Custom software development | Fully remote | Python, Django, Rust, Java, C++ |  |  | Yes |
 | [ComeHome](https://europeanremote.com/teams/comehome) | United States | Real Estate & Hospitality | Fully remote | JavaScript, Node.js, TypeScript |  |  |  |
 | [Comehome](https://europeanremote.com/teams/comehome-srl) | Italy | Collaboration | Hybrid remote |  |  |  |  |
-| [commercetools](https://europeanremote.com/teams/commercetools) | Germany | E-commerce | Hybrid remote | Java, JavaScript, C#, .NET, PHP, AWS |  |  |  |
+| [commercetools](https://europeanremote.com/teams/commercetools) | Germany | E-commerce | Hybrid remote | Java, JavaScript, C#, .NET, PHP, AWS |  |  | Yes |
 | [Constructor.io](https://europeanremote.com/teams/constructorio) | United States | E-commerce | Fully remote | JavaScript, Node.js, AWS |  |  | Yes |
 | [Cribl](https://europeanremote.com/teams/cribl) | United States | DevOps | Fully remote | JavaScript, AWS |  |  | Yes |
 | [Datadog](https://europeanremote.com/teams/datadog) | United States | Infrastructure | Hybrid remote | Java, Golang, JavaScript, Java EE, PHP, Ruby, .NET, C# and 2 more |  |  | Yes |
 | [DeepL](https://europeanremote.com/teams/deepl) | Germany | AI tools | Hybrid remote | Python, Cloudflare |  |  |  |
 | [DexCare](https://europeanremote.com/teams/dexcare) | United States | Healthcare | Hybrid remote | JavaScript |  |  |  |
-| [DigitalOcean](https://europeanremote.com/teams/digitalocean) | United States | Infrastructure | Fully remote | Linux, Golang, Kubernetes, Python, React |  |  |  |
+| [DigitalOcean](https://europeanremote.com/teams/digitalocean) | United States | Infrastructure | Hybrid remote | Linux, Golang, Kubernetes, Python, React |  |  |  |
 | [Discourse](https://europeanremote.com/teams/discourse) | United States | Collaboration | Fully remote | Ruby, Rails, Ember.js |  |  |  |
 | [Docker](https://europeanremote.com/teams/docker) | United States | Infrastructure | Fully remote | Golang, C#, Swift, React, JavaScript, Electron |  |  | Yes |
 | [Doist](https://europeanremote.com/teams/doist) | Portugal | Project management | Fully remote | Python, Golang, React, ES6, AWS |  |  | Yes |
 | [DoiT International](https://europeanremote.com/teams/doit) | United States | Infrastructure | Fully remote | Golang, PHP, JavaScript, AWS, GCP |  |  | Yes |
-| [Domyn](https://europeanremote.com/teams/igenius) | Italy | AI tools | Hybrid remote | Python, Java, GCP |  |  | Yes |
+| [Domyn](https://europeanremote.com/teams/igenius) | Italy | AI tools | Hybrid remote | Python, Java, GCP |  |  |  |
 | [Dribbble](https://europeanremote.com/teams/dribbble) | United States | Marketplace | Fully remote | Ruby, Rails, JavaScript, Vue.js, AWS |  | Yes |  |
 | [DuckDuckGo](https://europeanremote.com/teams/duckduckgo) | United States | Search engine tools | Fully remote | C#, .NET, Kotlin, Swift, Golang, Perl | Yes | Yes | Yes |
 | [Eagle Eye Networks](https://europeanremote.com/teams/eagle-eye-networks) | United States | Cybersecurity | Hybrid remote |  |  |  |  |
@@ -92,9 +91,9 @@ To add a company or correct an entry, read [CONTRIBUTING.md](CONTRIBUTING.md) or
 | [Fever](https://europeanremote.com/teams/fever) | Spain | Media & Entertainment | Hybrid remote | Python, Flask, Django |  |  | Yes |
 | [Fiat Republic](https://europeanremote.com/teams/fiat-republic) | United Kingdom | FinTech | Hybrid remote |  |  |  |  |
 | [FitBark](https://europeanremote.com/teams/fitbark) | United States | IoT & Hardware | Hybrid remote |  |  |  |  |
-| [FloQast](https://europeanremote.com/teams/floqast) | United States | FinTech | Hybrid remote | Java, Golang, MongoDB, AWS |  |  |  |
+| [FloQast](https://europeanremote.com/teams/floqast) | United States | FinTech | Hybrid remote | Java, Golang, MongoDB, AWS |  |  | Yes |
 | [Flywire](https://europeanremote.com/teams/flywire) | United States | FinTech | Hybrid remote | Java, React |  |  |  |
-| [Folk](https://europeanremote.com/teams/folk) | France | Sales | Fully remote |  |  |  |  |
+| [Folk](https://europeanremote.com/teams/folk) | France | Sales | Fully remote |  |  |  | Yes |
 | [Fornova](https://europeanremote.com/teams/fornova) | Israel | Real Estate & Hospitality | Fully remote |  |  |  |  |
 | [Found](https://europeanremote.com/teams/found) | United States | FinTech | Fully remote | Ruby, Rails, React, TypeScript |  |  |  |
 | [Garner Health](https://europeanremote.com/teams/garner-health) | United States | Healthcare | Hybrid remote |  |  |  |  |
@@ -116,44 +115,43 @@ To add a company or correct an entry, read [CONTRIBUTING.md](CONTRIBUTING.md) or
 | [Heroku](https://europeanremote.com/teams/heroku) | United States | Infrastructure | Hybrid remote | Ruby, Golang, AWS |  |  |  |
 | [Hims](https://europeanremote.com/teams/hims) | United States | Healthcare | Fully remote | Kotlin, React, Node.js, AWS, GCP |  |  | Yes |
 | [Honeybadger](https://europeanremote.com/teams/honeybadger) | United States | Infrastructure | Fully remote | Ruby, Rails, PHP, Java, React, JavaScript, AWS | Yes | Yes |  |
-| [Hopper](https://europeanremote.com/teams/hopper) | Canada | Travel | Hybrid remote | Scala, Ruby, Java, React, TypeScript, GCP |  |  | Yes |
+| [Hopper](https://europeanremote.com/teams/hopper) | Canada | Travel | Hybrid remote | Scala, Ruby, Java, React, TypeScript, GCP |  |  |  |
 | [Icertis](https://europeanremote.com/teams/icertis) | United States | LegalTech | Hybrid remote | C#, .NET, Angular, Azure |  |  | Yes |
 | [Included Health](https://europeanremote.com/teams/included-health) | United States | Healthcare | Hybrid remote | Golang, Rails, React, TypeScript, Next.js |  |  |  |
 | [Intercom](https://europeanremote.com/teams/intercom) | United States | Customer support | Hybrid remote | Ruby, Golang, PHP, Python, JavaScript, AWS |  |  |  |
 | [IonQ](https://europeanremote.com/teams/ionq) | United States | Technology | Hybrid remote | AWS, Azure |  |  |  |
 | [ISARA Corporation](https://europeanremote.com/teams/isara-corporation) | Canada | Cybersecurity | Hybrid remote | JavaScript |  |  |  |
-| [Jobbatical](https://europeanremote.com/teams/jobbatical) | Estonia | HR & Recruitment | Fully remote | Express, GraphQL, Node.js, JavaScript, React, GCP |  | Yes | Yes |
+| [Jobbatical](https://europeanremote.com/teams/jobbatical) | Estonia | HR & Recruitment | Fully remote | Express, GraphQL, Node.js, JavaScript, React, GCP |  | Yes |  |
 | [Judi Health](https://europeanremote.com/teams/capital-rx) | United States | Healthcare | Fully remote |  |  |  |  |
 | [Kaggle](https://europeanremote.com/teams/kaggle) | United States | Collaboration | Fully remote | R, Python, C++, TypeScript, GCP |  |  |  |
 | [Katana](https://europeanremote.com/teams/katana) | Estonia | Enterprise Software | Fully remote | Node.js, React, AWS |  |  |  |
-| [Kentik](https://europeanremote.com/teams/kentik) | United States | DevOps | Hybrid remote | Golang, C, Node.js, AWS |  |  | Yes |
 | [Kit (formerly ConvertKit)](https://europeanremote.com/teams/kit) | United States | Communication | Fully remote | Ruby, Rails, JavaScript, React, AWS |  |  | Yes |
 | [Kitopi](https://europeanremote.com/teams/kitopi) | United Arab Emirates | E-commerce | Hybrid remote | Java, AWS |  |  |  |
-| [Kittl](https://europeanremote.com/teams/kittl) | Germany | Collaboration | Hybrid remote | Node.js, Redux |  |  |  |
-| [Koru Kids](https://europeanremote.com/teams/koru-kids) | United Kingdom | Marketplace | Hybrid remote | JavaScript |  |  | Yes |
+| [Kittl](https://europeanremote.com/teams/kittl) | Germany | Collaboration | Hybrid remote | Node.js, Redux |  |  | Yes |
+| [Koru Kids](https://europeanremote.com/teams/koru-kids) | United Kingdom | Marketplace | Hybrid remote | JavaScript |  |  |  |
 | [KPI6](https://europeanremote.com/teams/kpi6) | Italy | AI tools | Hybrid remote | AWS |  |  |  |
 | [Kyruus](https://europeanremote.com/teams/kyruus) | United States | Healthcare | Fully remote | AWS |  |  |  |
 | [Labelbox](https://europeanremote.com/teams/labelbox) | United States | AI tools | Hybrid remote | AWS |  |  |  |
 | [LetsGetChecked](https://europeanremote.com/teams/letsgetchecked) | United States | Healthcare | Hybrid remote |  |  |  |  |
 | [Lighthouse](https://europeanremote.com/teams/lighthouse) | United Kingdom | Real Estate & Hospitality | Hybrid remote | Node.js, React, JavaScript |  |  |  |
 | [Linux Foundation](https://europeanremote.com/teams/linux-foundation) | United States | Operating Systems | Fully remote | Serverless Framework, Node.js, Golang, Python, Ruby, Angular, TypeScript, JavaScript and 1 more |  | Yes | Yes |
-| [Lumenalta](https://europeanremote.com/teams/lumenalta) | United States | Custom software development | Fully remote | PHP, Python, Node.js, Java, Spring Framework, JavaScript, TypeScript, React and 1 more |  |  | Yes |
+| [Lumenalta](https://europeanremote.com/teams/lumenalta) | United States | Custom software development | Fully remote | PHP, Python, Node.js, Java, Spring Framework, JavaScript, TypeScript, React and 1 more |  |  |  |
 | [Luxoft](https://europeanremote.com/teams/luxoft) | Switzerland | Custom software development | Hybrid remote | Java, Kotlin, Spring Framework, PHP, Python, .NET, C#, Node.js and 5 more |  |  | Yes |
-| [Lydia](https://europeanremote.com/teams/lydia) | France | FinTech | Hybrid remote | Python, Java |  |  |  |
+| [Lydia](https://europeanremote.com/teams/lydia) | France | FinTech | Hybrid remote | Python, Java |  |  | Yes |
 | [MailerLite](https://europeanremote.com/teams/mailerlite) | Lithuania | Communication | Fully remote | PHP, JavaScript, React, Vue.js | Yes | Yes | Yes |
 | [Mapbox](https://europeanremote.com/teams/mapbox) | United States | Maps | Hybrid remote | Node.js, Express, JavaScript, C++, Qt, React, TypeScript, AWS and 2 more |  |  | Yes |
 | [Marigold](https://europeanremote.com/teams/marigold) | United States | Marketing | Hybrid remote | JavaScript |  |  |  |
-| [Mechanical Orchard](https://europeanremote.com/teams/mechanical-orchard) | United States | Enterprise Software | Fully remote | Java, Python, Elixir, Rust, Golang |  |  |  |
+| [Mechanical Orchard](https://europeanremote.com/teams/mechanical-orchard) | United States | Enterprise Software | Fully remote | Java, Python, Elixir, Rust, Golang |  |  | Yes |
 | [Medallion](https://europeanremote.com/teams/medallion) | United States | Healthcare | Fully remote |  |  |  |  |
 | [Mentalyc](https://europeanremote.com/teams/mentalyc) | United States | Healthcare | Fully remote |  |  |  |  |
 | [Miro](https://europeanremote.com/teams/miro) | United States | Collaboration | Hybrid remote | Java, Python, JavaScript, TypeScript |  |  |  |
-| [Modelwise](https://europeanremote.com/teams/modelwise) | Germany | AI tools | Fully remote |  |  |  |  |
+| [Modelwise](https://europeanremote.com/teams/modelwise) | Germany | AI tools | Fully remote |  |  |  | Yes |
 | [Mon Ami](https://europeanremote.com/teams/mon-ami) | United States | Healthcare | Hybrid remote | Ruby, Rails, JavaScript |  |  |  |
 | [Mondoo](https://europeanremote.com/teams/mondoo) | United States | Cybersecurity | Hybrid remote | React, TypeScript |  |  | Yes |
 | [MongoDB](https://europeanremote.com/teams/mongodb) | United States | Databases & tools | Hybrid remote | Golang, Python, Dart, C#, C++, TypeScript, AWS, Azure and 1 more |  |  | Yes |
 | [Monzo](https://europeanremote.com/teams/monzo) | United Kingdom | FinTech | Hybrid remote | Golang, AWS |  |  | Yes |
 | [Mozilla](https://europeanremote.com/teams/mozilla) | United States | Browsers | Hybrid remote | C++, Rust, Python, React, JavaScript, TypeScript, AWS |  |  | Yes |
-| [Musixmatch](https://europeanremote.com/teams/musixmatch) | Italy | Media & Entertainment | Hybrid remote |  |  |  |  |
+| [Musixmatch](https://europeanremote.com/teams/musixmatch) | Italy | Media & Entertainment | Hybrid remote |  |  |  | Yes |
 | [Naologic](https://europeanremote.com/teams/naologic) | United States | Automation | Fully remote | Node.js, Golang, TypeScript, Angular, Azure, AWS, GCP | Yes |  | Yes |
 | [Neko Health](https://europeanremote.com/teams/neko-health) | Sweden | Healthcare | Hybrid remote |  |  |  |  |
 | [Netguru](https://europeanremote.com/teams/netguru) | Poland | Custom software development | Hybrid remote | Python, Node.js, Ruby, Rails, Elixir, Java, .NET, WordPress and 10 more | Yes |  | Yes |
@@ -169,13 +167,13 @@ To add a company or correct an entry, read [CONTRIBUTING.md](CONTRIBUTING.md) or
 | [OpenGov](https://europeanremote.com/teams/opengov) | United States | DevOps | Hybrid remote |  |  |  |  |
 | [Personio](https://europeanremote.com/teams/personio) | Germany | HR & Recruitment | Hybrid remote |  |  |  |  |
 | [Pimloc](https://europeanremote.com/teams/pimloc) | United Kingdom | Cybersecurity | Hybrid remote | JavaScript |  |  |  |
-| [Pismo](https://europeanremote.com/teams/pismo) | Brazil | FinTech | Hybrid remote |  |  |  | Yes |
+| [Pismo](https://europeanremote.com/teams/pismo) | Brazil | FinTech | Hybrid remote |  |  |  |  |
 | [Plentific](https://europeanremote.com/teams/plentific) | United Kingdom | Real Estate & Hospitality | Hybrid remote | PHP, JavaScript |  |  | Yes |
 | [Potentially](https://europeanremote.com/teams/potentially) | United Kingdom | EdTech | Fully remote | Kotlin, Spring Framework, Java, PHP, Angular, TypeScript, AWS | Yes |  |  |
 | [Prezi](https://europeanremote.com/teams/prezi) | Hungary | Productivity tool | Fully remote | Scala, Python, JavaScript, React, Vue.js, Svelte |  |  | Yes |
-| [Prezly](https://europeanremote.com/teams/prezly) | Belgium | Marketing | Fully remote | PHP, Symfony, React, JavaScript, TypeScript, Next.js, AWS |  |  |  |
+| [Prezly](https://europeanremote.com/teams/prezly) | Belgium | Marketing | Fully remote | PHP, Symfony, React, JavaScript, TypeScript, Next.js, AWS |  |  | Yes |
 | [Primer.io](https://europeanremote.com/teams/primerio) | United Kingdom | FinTech | Fully remote | Node.js, JavaScript, TypeScript, React, Vue.js, Svelte |  |  | Yes |
-| [Process Street](https://europeanremote.com/teams/process-street) | United States | Automation | Fully remote | Scala, Angular, React, AWS |  |  | Yes |
+| [Process Street](https://europeanremote.com/teams/process-street) | United States | Automation | Fully remote | Scala, Angular, React, AWS |  |  |  |
 | [Prodly](https://europeanremote.com/teams/prodly) | United States | DevOps | Hybrid remote |  |  |  |  |
 | [Qonto](https://europeanremote.com/teams/qonto) | France | FinTech | Fully remote | Golang, Ruby, Python, Ember.js, JavaScript, TypeScript, AWS |  |  | Yes |
 | [Qualio](https://europeanremote.com/teams/qualio) | United States | Healthcare | Fully remote | JavaScript, Node.js |  |  | Yes |
@@ -185,8 +183,8 @@ To add a company or correct an entry, read [CONTRIBUTING.md](CONTRIBUTING.md) or
 | [RedHat](https://europeanremote.com/teams/redhat) | United States | Operating Systems | Hybrid remote | Java, Spring Framework, Gradle, Kafka, Red Hat AMQ, ActiveMQ, Swagger, React |  |  | Yes |
 | [Remote](https://europeanremote.com/teams/remote) | United States | HR & Recruitment | Fully remote |  |  |  | Yes |
 | [Revolut](https://europeanremote.com/teams/revolut) | United Kingdom | FinTech | Hybrid remote | Python, Node.js, Java, JavaScript |  |  |  |
-| [Sauce Labs](https://europeanremote.com/teams/sauce-labs) | United States | Developer Tools | Hybrid remote | JavaScript |  |  | Yes |
-| [Seon](https://europeanremote.com/teams/seon) | United States | FinTech | Hybrid remote | Python |  |  |  |
+| [Sauce Labs](https://europeanremote.com/teams/sauce-labs) | United States | Developer Tools | Hybrid remote | JavaScript |  |  |  |
+| [Seon](https://europeanremote.com/teams/seon) | United States | FinTech | Hybrid remote | Python |  |  | Yes |
 | [SerpApi](https://europeanremote.com/teams/serpapi) | United States | Developer Tools | Fully remote | Ruby, Rails, Node.js, Python, Golang, JavaScript, AWS | Yes | Yes | Yes |
 | [Shopfully](https://europeanremote.com/teams/shopfully) | Italy | E-commerce | Hybrid remote | PHP, AWS |  |  | Yes |
 | [Shopify](https://europeanremote.com/teams/shopify) | United States | E-commerce | Fully remote | Ruby, Rails, GraphQL, Java, TypeScript, React, GCP |  |  | Yes |
@@ -198,7 +196,7 @@ To add a company or correct an entry, read [CONTRIBUTING.md](CONTRIBUTING.md) or
 | [Somatus](https://europeanremote.com/teams/somatus) | United States | Healthcare | Hybrid remote | Python, R, AWS |  |  |  |
 | [SOPHiA GENETICS](https://europeanremote.com/teams/sophia-genetics) | Switzerland | Healthcare | Hybrid remote |  |  |  | Yes |
 | [SportsVisio](https://europeanremote.com/teams/sportsvisio) | United States | Media & Entertainment | Fully remote |  |  |  |  |
-| [StackOverflow](https://europeanremote.com/teams/stackoverflow) | United States | Collaboration | Fully remote | C#, .NET, TypeScript |  | Yes | Yes |
+| [StackOverflow](https://europeanremote.com/teams/stackoverflow) | United States | Collaboration | Fully remote | C#, .NET, TypeScript |  | Yes |  |
 | [Startup Bakery](https://europeanremote.com/teams/startup-bakery) | Italy | Technology | Hybrid remote | Node.js, Python, Java, Scala |  |  |  |
 | [Stax](https://europeanremote.com/teams/stax) | United States | FinTech | Hybrid remote | JavaScript, Cloudflare |  |  |  |
 | [Strapi](https://europeanremote.com/teams/strapi) | France | Developer Tools | Fully remote | Node.js, TypeScript |  |  |  |
@@ -210,22 +208,22 @@ To add a company or correct an entry, read [CONTRIBUTING.md](CONTRIBUTING.md) or
 | [Synthego](https://europeanremote.com/teams/synthego) | United States | Healthcare | Hybrid remote | Python, Salesforce CPQ, Cloudflare |  |  |  |
 | [Synthesia](https://europeanremote.com/teams/synthesia) | United Kingdom | AI tools | Hybrid remote | PHP, TypeScript, React, AWS | Yes | Yes | Yes |
 | [Talent Garden](https://europeanremote.com/teams/talent-garden) | Italy | EdTech | Hybrid remote |  |  |  |  |
-| [Talkable](https://europeanremote.com/teams/talkable) | United States | Marketing | Fully remote | Ruby, Rails, React, TypeScript, JavaScript, AWS |  |  |  |
-| [Talkdesk](https://europeanremote.com/teams/talkdesk) | United States | Communication | Hybrid remote |  |  |  | Yes |
+| [Talkable](https://europeanremote.com/teams/talkable) | United States | Marketing | Fully remote | Ruby, Rails, React, TypeScript, JavaScript, AWS |  |  | Yes |
+| [Talkdesk](https://europeanremote.com/teams/talkdesk) | United States | Communication | Hybrid remote |  |  |  |  |
 | [Taxdoo](https://europeanremote.com/teams/taxdoo) | Germany | FinTech | Fully remote |  |  |  |  |
 | [Tenable](https://europeanremote.com/teams/tenable) | United States | Cybersecurity | Hybrid remote | JavaScript |  |  | Yes |
 | [Tentacle](https://europeanremote.com/teams/tentacle) | Germany | Media & Entertainment | Hybrid remote |  |  |  |  |
 | [ThinkIN](https://europeanremote.com/teams/thinkinside) | Italy | IoT & Hardware | Hybrid remote | Java |  |  |  |
 | [thoughtbot](https://europeanremote.com/teams/thoughtbot) | United States | Design | Fully remote | Ruby, Rails, Golang, Elixir, React, JavaScript, AWS | Yes | Yes |  |
-| [Tilt](https://europeanremote.com/teams/tilt) | United States | FinTech | Fully remote | C#, React, jQuery, Azure |  |  |  |
+| [Tilt](https://europeanremote.com/teams/tilt) | United States | FinTech | Fully remote | C#, React, jQuery, Azure |  |  | Yes |
 | [Toggl](https://europeanremote.com/teams/toggl) | Estonia | Productivity tool | Fully remote | Golang, Ruby, JavaScript, GCP | Yes | Yes | Yes |
 | [Travis](https://europeanremote.com/teams/travis) | Germany | Infrastructure | Fully remote | Golang, Ruby, JavaScript, Ember.js, Heroku |  | Yes |  |
 | [Treatwell](https://europeanremote.com/teams/treatwell) | United Kingdom | Marketplace | Hybrid remote | Node.js, JavaScript |  |  | Yes |
 | [Treehouse Games](https://europeanremote.com/teams/treehouse-games) | United States | Media & Entertainment | Fully remote | Python, Java, Golang, Node.js |  |  |  |
 | [TuneIn](https://europeanremote.com/teams/tunein) | United States | Media & Entertainment | Fully remote | ASP.NET, Next.js, jQuery, GCP |  |  |  |
 | [Tyk](https://europeanremote.com/teams/tyk) | United Kingdom | Infrastructure | Fully remote | Golang, React, JavaScript, TypeScript, AWS, Azure, OpenShift |  | Yes | Yes |
-| [Unifonic](https://europeanremote.com/teams/unifonic) | Saudi Arabia | Communication | Hybrid remote |  |  |  | Yes |
-| [Unobravo](https://europeanremote.com/teams/unobravo) | Italy | Healthcare | Hybrid remote | JavaScript |  |  |  |
+| [Unifonic](https://europeanremote.com/teams/unifonic) | Saudi Arabia | Communication | Hybrid remote |  |  |  |  |
+| [Unobravo](https://europeanremote.com/teams/unobravo) | Italy | Healthcare | Hybrid remote | JavaScript |  |  | Yes |
 | [vCluster Labs](https://europeanremote.com/teams/vcluster-labs) | United States | DevOps | Fully remote | Golang, Python |  |  | Yes |
 | [Vectra](https://europeanremote.com/teams/vectra) | United States | Cybersecurity | Hybrid remote | Java, Apex, JavaScript |  |  |  |
 | [Venly](https://europeanremote.com/teams/venly) | Belgium | Blockchain | Hybrid remote | Java, C#, Angular, JavaScript |  |  |  |
